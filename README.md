@@ -7,3 +7,4 @@ This privacy policy URL is to just fulfill the mandatory requirement of these st
 * My apps include  
   * [Pure Battery Analytics](https://www.microsoft.com/en-us/p/pure-battery-analytics/9nblggh4x4k3?activetab=pivot:overviewtab)
   * [Pure Battery Addon](https://www.microsoft.com/en-us/p/pure-battery-analytics/9N3HDTNCF6Z8)
+  * others (that were published when I was a student learning app development before 2018 or before)
